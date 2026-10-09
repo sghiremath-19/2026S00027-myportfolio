@@ -36,6 +36,13 @@ h2 {
     border-radius: 0px 0px 8px 8px;
 }
 
+.click {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 2rem;
+    transform: rotate3d(30);
+    transition: 50ms;
+}
+
 .logo {
     font-size: 1.5rem;
     color: #c7f36b;
@@ -58,6 +65,27 @@ h2 {
 .nav-links a:hover {
     color: #ff725e;
     transform: scale(1.05);
+}
+
+.greeting {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.greet {
+    font-size: 2rem;
+    font-weight: 800;
+    padding: 24px 52px;
+    color:#153b35;
+    margin-right: 2rem;
+}
+.color {
+    color: #c7f36b;
+    font-style: oblique;
+    font-display: inherit;
+    font-size: 3rem;
 }
 
 .btn a {

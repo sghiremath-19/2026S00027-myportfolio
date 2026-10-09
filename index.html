@@ -7,6 +7,7 @@
 
     <title>Home | My Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
 </head>
 
 <body>
@@ -20,13 +21,14 @@
         </div>
     </nav>
 
-
-    <nav class="btn">
-
-        <a href="#aboutme">ABOUT ME</a>
-        <a href="#skills">Skills I'm Learning</a>
-        <a href="#Roadmap">MY Roadmap</a><br>
-    </nav>
+    <div class="greeting">
+        <nav class="btn">
+            <a href="#aboutme">ABOUT ME</a>
+            <a href="#skills">Skills I'm Learning</a>
+            <a href="#Roadmap">MY Roadmap</a><br>
+        </nav>
+        <h2 id="greet">Good <span id="time"></span>!!</h2>
+    </div>
     <br>
     <br>
     <section class="hero">
@@ -86,7 +88,7 @@
 
     <hr>
     <footer>
-        <p>&copy; 2026 MyWebsite. All rights reserved.</p>
+        <p>&copy; <span id="year">2023</span> MyWebsite. All rights reserved.</p>
         <div class="footer-links">
             <a href="https://github.com/sghiremath-19" target="_blank">
                 My github </a>
