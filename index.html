@@ -11,15 +11,21 @@
 </head>
 
 <body>
-    <nav class="navbar">
-        <h1 class="logo">Sandesh G Hiremath</h1>
-        <div class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="aboutme.html">About</a>
-            <a href="project.html">Projects</a>
-            <a href="contact.html">Contact</a>
-        </div>
-    </nav>
+    <header class="navbar">
+        <a href="index.html" class="logo">Sandesh G Hiremath</a>
+        <button class="site-header_nav-toggle" type="button" aria-expanded="false"
+            aria-controls="primary-nav">Menu</button>
+        <nav class="site-header_nav" id="primary-nav">
+
+            <ul class="site-header_nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutme.html">About</a></li>
+                <li> <a href="project.html">Projects</a></li>
+                <li> <a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
 
     <div class="greeting">
         <nav class="btn">
@@ -27,7 +33,7 @@
             <a href="#skills">Skills I'm Learning</a>
             <a href="#Roadmap">MY Roadmap</a><br>
         </nav>
-        <h2 id="greet">Good <span id="time"></span>!!</h2>
+        <h2 id="greet">Good <br><span id="time"></span>!!</h2>
     </div>
     <br>
     <br>

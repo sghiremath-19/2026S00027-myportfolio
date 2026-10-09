@@ -26,12 +26,19 @@ yearSpan.textContent = currentYear  ;
 const greet = document.querySelector("#greet");
 greet.classList.add("greet");
 
-document.querySelector("h1").addEventListener('click', function() {
-    console.log('somebody poked the heading');
-});
-
-const heading = document.querySelector("h1");
+const heading = document.querySelector(".logo");
 heading.addEventListener('click', function(event) {
+    console.log('somebody poked the heading');
     console.log(`you clicked:`,event.target.textContent);
     heading.classList.toggle('click');
-}); 
+});
+
+const navToggle = document.querySelector('.site-header_nav-toggle');
+const siteNav = document.querySelector('.site-header_nav');
+
+if (navToggle && siteNav) {
+    navToggle.addEventListener('click', function () {
+        const isOpen = siteNav.classList.toggle('nav-open');
+        navToggle.setAttribute('aria-expanded', String(isOpen));
+    });
+}
