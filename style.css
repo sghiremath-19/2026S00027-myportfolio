@@ -98,6 +98,7 @@ h2 {
     align-items: center;
     gap: 16px;
     color: #18342f;
+    justify-content: flex-start;
 }
 
 .hero-content h2 {
