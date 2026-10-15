@@ -1,3 +1,7 @@
+console.log("workingaaa")
+
+
+
 const date = new Date()
 const change = document.querySelector("#time");
 const currentTime = date.getHours();
@@ -33,12 +37,3 @@ heading.addEventListener('click', function(event) {
     heading.classList.toggle('click');
 });
 
-const navToggle = document.querySelector('.site-header_nav-toggle');
-const siteNav = document.querySelector('.site-header_nav');
-
-if (navToggle && siteNav) {
-    navToggle.addEventListener('click', function () {
-        const isOpen = siteNav.classList.toggle('nav-open');
-        navToggle.setAttribute('aria-expanded', String(isOpen));
-    });
-}

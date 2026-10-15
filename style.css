@@ -1,10 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
-* {
+/* * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-}
+} */
 
 body {
     font-family: 'Space Grotesk', sans-serif;
@@ -25,18 +25,7 @@ h2 {
 
 
 
-.navbar {
-    position: sticky;
-    top: 0;
-    background-color: #153b35;
-    height: 80px;
-    padding: 16px 32px;
-    border-bottom: 3px solid #c7f36b;
-    border-radius: 0px 0px 8px 8px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
+
 
 .click {
     font-family: 'Times New Roman', Times, serif;
@@ -50,59 +39,17 @@ h2 {
     color: #c7f36b;
 }
 
-.site-header_nav-toggle {
-    border: 1px solid transparent;
-    display: inline-block;
-    padding: 8px 20px;
-    border-radius: 25px;
-    color: #18342f;
-    text-decoration: wavy;
-    margin: 5px;
-    transition: all 0.3s ease;
-    backdrop-filter: blur(5px);
-}
-
-.site-header_nav-toggle:hover {
-    background-color: #ff725e;
-    color: #0e2e29;
-    transform: scale(1.05);
-}
-
-.site-header_nav-list {
-    color: #f8fcf8;
-    font-size: 0.9rem;
-    border: solid transparent 1px #ff725e;
-    transition: all 0.3s ease-in-out;
-    backdrop-filter: blur(0.3px);
+.navbar {
+    position: sticky;
+    top: 0;
     background-color: #153b35;
-    list-style: none;
-    display: none;
-    gap: 24px;
-    margin: 0;
-    padding: 0;
-}
-
-
-
-.site-header_nav-list a {
-    color: #f8fcf8;
-    font-size: 0.9rem;
-    border: solid transparent 1px #ff725e;
-    transition: all 0.3s ease-in-out;
-    backdrop-filter: blur(0.3px);
-    background-color: #153b35;
-}
-
-
-
-.site-header_nav-list a:hover {
-    color: #ff725e;
-    transform: scale(1.05);
-}
-
-.site-header_nav.nav-open .site-header_nav-list {
+    height: 80px;
+    padding: 16px 32px;
     display: flex;
-    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #c7f36b;
+    border-radius: 0px 0px 8px 8px;
 }
 
 .nav-links {
@@ -123,6 +70,8 @@ h2 {
     color: #ff725e;
     transform: scale(1.05);
 }
+
+
 
 
 .greeting {
@@ -147,6 +96,7 @@ h2 {
     font-size: 3rem;
 }
 
+
 .btn a {
     /* background-color: rgba(255, 255, 255, 0.15); */
     border: 1px solid transparent;
@@ -158,6 +108,7 @@ h2 {
     margin: 5px;
     transition: all 0.3s ease;
     backdrop-filter: blur(5px);
+    font-size: medium;
 }
 
 .btn a:hover {
@@ -227,32 +178,36 @@ h2 {
 
 .card-row {
     display: flex;
-    /* flex-direction: column; */
-    justify-content: center;
+    
+    justify-content: space-around;
     align-items: center;
-    flex-wrap: wrap;
     gap: 20px;
 }
 
 .card {
-    background-color: #f8fcf8;
-    border-radius: 10px;
+    /* background-color: #f8fcf8;
     border: #ff725e solid 1px;
-    padding: 28px;
-    flex: 1;
-    min-width: 200px;
-    min-height: 200px;
-    box-shadow: 0 2px 8px rgb(0, 0, 0, 0.7);
+    box-shadow: 0 2px 8px rgb(0, 0, 0, 0.7); */
+    box-sizing: border-box;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    color: #18342f;
+    gap: 1.25rem;
+    padding: 2rem;
+    border-left: 3px solid #ff725e;
+    border-radius: 24px;
+    background: linear-gradient(155deg, rgba(255, 255, 255, 0.96), rgba(235, 250, 255, 0.88));
+    box-shadow: 0 18px 50px rgba(28, 57, 92, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    text-align: center;
+    backdrop-filter: blur(14px);
+    transition: transform 220ms ease, box-shadow 220ms ease;
+    
 }
 
 .card:hover {
-    box-shadow: 0 4px 12px rgb(0, 0, 0, 0.7);
-    transform: scale(1.18);
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(31, 56, 92, 0.32);
 }
 
 .hero1 {
@@ -262,16 +217,36 @@ h2 {
     margin: 45px 50px;
     border-radius: 1rem;
     display: flex;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
+    gap: 2rem;
+}
+
+.profile-pic {
+    flex: 0 0 112px;
+    width: 112px;
+    height: 112px;
+    overflow: hidden;
+    border: 4px solid #c7f36b;
+    border-radius: 50%;
+    box-shadow: 0 4px 14px rgba(21, 59, 53, 0.25);
+
+}
+
+.profile-pic img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    /* object-fit: cover; */
 }
 
 .hero-content1 {
-    max-width: 560px;
-    text-align: center;
+    flex: 1;
+    max-width: none;
+    text-align: left;
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: flex-start;
     gap: 16px;
     color: #18342f;
 }
@@ -282,10 +257,24 @@ h2 {
     color: #18342f;
 }
 
-#aboutme {
-    font-weight: 900;
-    font-style: normal;
-    font-size: larger;
+@media (max-width: 640px) {
+    .hero1 {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+        margin: 24px 16px;
+        padding: 28px 24px;
+    }
+
+    .profile-pic {
+        flex-basis: 88px;
+        width: 88px;
+        height: 88px;
+    }
+
+    .hero-content1 {
+        width: 100%;
+    }
 }
 
 main {
@@ -323,23 +312,6 @@ footer {
 
 .footer-links a:hover {
     color: #ffffff;
-}
-
-#photo {
-    padding: 1rem;
-}
-
-#card {
-    border: 1px;
-    padding: 1rem;
-    margin-bottom: 1rem;
-    margin-right: 10rem;
-    margin-left: 15rem;
-    margin-top: 2rem;
-    background-color: #0e2e29;
-    border: #ff725e solid 1px;
-    border-radius: 2rem;
-    color: #f8fcf8;
 }
 
 #card1 {
@@ -393,17 +365,6 @@ footer {
     line-height: 2.0;
 }
 
-.card2 {
-    padding: 1rem;
-    margin-bottom: 1rem;
-    margin-right: 10rem;
-    margin-left: 15rem;
-    margin-top: 2rem;
-    border: 2px dotted #ff725e;
-    background-color: #0e2e29;
-    border-radius: 2rem;
-}
-
 #card3 {
     display: flex;
     flex-direction: column;
@@ -453,6 +414,55 @@ td {
     margin-top: 10px;
 
 }
+.project-section{
+    background-color: #f8fcf8;
+    min-height: 420px;
+    padding: 40px 32px;
+    margin: 45px 50px;
+    border-radius: 1rem;
+    display: flex;
+    justify-content: flex-start;
+    
+    flex-direction: column;
+    gap: 2rem;
+
+}
+
+.project-section h2 {
+    text-align: center;
+    font-size: 60px;
+    font-weight: 800;
+}
+.class-btn{
+     border: 1px solid transparent;
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 25px;
+    color: #18342f;
+    text-decoration: wavy;
+    margin: 5px;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+    font-size: medium;
+}
+
+#projectGrid {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+/* From Uiverse.io by adamgiebl */ 
+.projectCard {
+  width: 190px;
+  height: 254px;
+  border-radius: 20px;
+  padding: 5px;
+  box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
+  background-image: linear-gradient(144deg,#AF40FF, #5B42F3 50%,#00DDEB);
+}
+
+
+
 
 
 #done {

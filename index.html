@@ -7,30 +7,25 @@
 
     <title>Home | My Portfolio</title>
     <link rel="stylesheet" href="style.css">
-    <script src="app.js" defer></script>
+    <script src="index.js" defer></script>
 </head>
 
 <body>
     <header class="navbar">
         <a href="index.html" class="logo">Sandesh G Hiremath</a>
-        <button class="site-header_nav-toggle" type="button" aria-expanded="false"
-            aria-controls="primary-nav">Menu</button>
-        <nav class="site-header_nav" id="primary-nav">
-
-            <ul class="site-header_nav-list">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="aboutme.html">About</a></li>
-                <li> <a href="project.html">Projects</a></li>
-                <li> <a href="contact.html">Contact</a></li>
-            </ul>
-
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="aboutme.html">About</a>
+            <a href="project.html">Projects</a>
+            <a href="contact.html">Contact</a>
         </nav>
     </header>
 
     <div class="greeting">
         <nav class="btn">
-            <a href="#aboutme">ABOUT ME</a>
+            <!-- <a href="#hobbies">Hobbies</a> -->
             <a href="#skills">Skills I'm Learning</a>
+            <a href="#My-intrest">My intrest</a><br>
             <a href="#Roadmap">MY Roadmap</a><br>
         </nav>
         <h2 id="greet">Good <br><span id="time"></span>!!</h2>
@@ -43,29 +38,16 @@
             <h2>Welcome to My Portfolio</h2>
             <p>This is a simple Portfolio layout. Flexbox is a powerful layout model in CSS that allows for
                 easy alignment and distribution of space among items in a container.</p>
-            <a href="#" class="btn">Get Started</a>
+            <a href="aboutme.html" class="btn">Get Started</a>
         </div>
     </section>
     <br>
     <br>
     <section class="cards-sec">
         <h2 class="sec-title">Introduction (My self)</h2>
-
         <div class="card-row">
-            <!-- <div class="card">
-             <h2>About me</h2>
-            <p> I am An aspiring System designer, currently studying in SIU with major in CSE and minor in AIML.<br>I
-                know to do coding in python, as i took major subject as cs in my class 12th, </p>
-            <p>My strenth is learning quickly,I learnt all type of physical games available in our college like
-                basketball, football, handball, volleyball etc..<br> Basically i am from <em>navodaya</em>a central
-                goverment funded school, they took atmost care of us.Because of them I am here.</p>
-            <p><strong>My Hobbies are:</strong>
-            <blockquote>playing cricket with friends and hangout with them, watching movies and series, </blockquote>Now
-            I am currently learning about computer languages which help me to be a <em>system designer</em></p>
-            <hr>
-            </div> -->
             <div class="card">
-                <h2>Skills I'm Learning</h2>
+                <h2 class="skills">Skills I'm Learning</h2>
                 <ul>
                     <li>HTML</li>
                     <li>CSS</li>
@@ -73,7 +55,24 @@
                     <li>JAVA</li>
                     <li>React</li>
                 </ul>
-                <hr>
+            </div>
+            <div class="card">
+                <h2 id="hobbies"> My Hobbies</h2>
+                <ul>
+                    <li>PLAY GAMES</li>
+                    <li>WATCH MOVIES, WEBSERIES</li>
+                    <li>READING BOOKS</li>
+                    <li>VIBE CODING</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h2 id="My-intrest">My intrest</h2>
+                <ul>
+                    <li>To actively participate in Hackathons</li>
+                    <li>TO build mu own operating system</li>
+                    <li>become an system designer</li>
+                    <li>At last to build a company</li>
+                </ul>
             </div>
             <div class="card">
                 <h2 id="Roadmap">My Roadmap:</h2>
@@ -83,9 +82,11 @@
                     <li>Build my Profile</li>
                     <li>Learn to upload for public server</li>
                 </ol>
-                <blockquote>"never play it safe"<br>"Risk hai to ishq hai"</blockquote>
-                <hr>
             </div>
+
+            <!-- <blockquote>"never play it safe"<br>"Risk hai to ishq hai"</blockquote> -->
+
+
         </div>
     </section>
 
