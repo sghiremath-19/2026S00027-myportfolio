@@ -1,3 +1,14 @@
+const date = new Date()
+const yearSpan = document.querySelector("#year");
+const currentYear = date.getFullYear();
+yearSpan.textContent = currentYear;
+
+
+
+
+
+
+
 const projects = [
     { id: 1, title: "calculator", description: "made by using python", category: "api", tag: "used only python" },
     { id: 2, title: "hand cricket", description: "made by using python", category: "api", tag: "used only python" },
@@ -11,12 +22,17 @@ function renderProject(projectList) {
 
     const html = projectList.map(function (project) {
         return `
-            
-            <div class="projectCard">
-                <h3 >${project.title}</h3>
-                <p >${project.description}[${project.tag}]</p>
-
-            </div>
+            <article class="custom-card">
+                <div class="card-image-wrapper">
+                <img src="https://unsplash.com" alt="Card feature image" class="card-img">
+                </div>
+                <div class="card-details">
+                    <span class="card-tag">${project.category}</span>
+                    <h3 class="card-title">${project.title}</h3>
+                    <p class="card-description">${project.description}[${project.tag}]</p>
+                    <a href="#" class="card-btn">View my project</a>
+                </div>
+            </article>
         `
     }).join("");
 

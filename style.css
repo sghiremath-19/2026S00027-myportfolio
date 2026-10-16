@@ -97,7 +97,7 @@ h2 {
 }
 
 
-.btn a {
+.greetbtn a {
     /* background-color: rgba(255, 255, 255, 0.15); */
     border: 1px solid transparent;
     display: inline-block;
@@ -111,7 +111,7 @@ h2 {
     font-size: medium;
 }
 
-.btn a:hover {
+.greetbtn a:hover {
     background-color: #c7f36b;
     color: #0e2e29;
     transform: scale(1.05);
@@ -255,6 +255,139 @@ h2 {
     font-size: 2.5rem;
     font-weight: 700;
     color: #18342f;
+}
+
+#githubCard {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.github-card {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: min(30rem, calc(100vw - 2rem));
+    gap: 1.25rem;
+    padding: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 24px;
+    background: linear-gradient(155deg, rgba(255, 255, 255, 0.96), rgba(235, 250, 255, 0.88));
+    box-shadow: 0 18px 50px rgba(28, 57, 92, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    text-align: center;
+    backdrop-filter: blur(14px);
+    transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+.github-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(31, 56, 92, 0.32);
+}
+
+.port {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.github-avatar {
+    width: 112px;
+    height: 112px;
+    border: 4px solid white;
+    border-radius: 50%;
+    outline: 3px solid #69cfc2;
+    object-fit: cover;
+    box-shadow: 0 8px 22px rgba(24, 90, 95, 0.2);
+}
+
+.github-card h3 {
+    margin: 0.5rem 0 0;
+    color: #173d4a;
+    font-size: 1.25rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.github-card .port p {
+    max-width: 24rem;
+    margin: 0.35rem 0;
+    color: #58727c;
+    line-height: 1.6;
+}
+
+.follow {
+    display: flex;
+    justify-content: space-around;
+    gap: 0.65rem;
+    padding-top: 0.4rem;
+}
+
+
+.github-card .num {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: 0.2rem;
+    padding: 0.8rem 0.35rem;
+    border: 1px solid rgba(62, 160, 157, 0.13);
+    border-radius: 15px;
+    background: rgba(102, 217, 199, 0.14);
+    color: #1b5960;
+    font-size: 1.05rem;
+    text-align: center;
+}
+
+.github-card .num br {
+    display: none;
+}
+
+.btn {
+    display: inline-block;
+    align-self: center;
+    margin: 0.25rem 0 0;
+    padding: 0.8rem 1.5rem;
+    border: 0;
+    border-radius: 25px;
+    background: linear-gradient(110deg, #168c88, #287cc2);
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 7px 18px rgba(30, 125, 153, 0.25);
+    transition: transform 220ms ease, background 220ms ease;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background: linear-gradient(110deg, #11736f, #205e9a);
+}
+
+@media (max-width: 420px) {
+    .github-card {
+        padding: 1.4rem;
+    }
+
+    .follow {
+        gap: 0.4rem;
+    }
+
+    .github-card .num {
+        padding: 0.7rem 0.2rem;
+        font-size: 0.9rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .github-card,
+    .btn {
+        transition: none;
+    }
+
+    .github-card:hover,
+    .btn:hover {
+        transform: none;
+    }
 }
 
 @media (max-width: 640px) {
@@ -414,52 +547,167 @@ td {
     margin-top: 10px;
 
 }
-.project-section{
+
+.project-section {
     background-color: #f8fcf8;
-    min-height: 420px;
+    min-height: 320px;
     padding: 40px 32px;
-    margin: 45px 50px;
+    margin: 14px 24px;
     border-radius: 1rem;
     display: flex;
-    justify-content: flex-start;
-    
     flex-direction: column;
-    gap: 2rem;
-
+    justify-content: center;
+    align-items: center;
 }
 
 .project-section h2 {
-    text-align: center;
-    font-size: 60px;
-    font-weight: 800;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 5rem;
+    font-weight: 900;
+    font-style: normal;
+    font-display: auto;
 }
+
+
+#filterButton {
+    row-gap: 5px;
+}
+
+
 .class-btn{
-     border: 1px solid transparent;
     display: inline-block;
-    padding: 8px 20px;
-    border-radius: 25px;
-    color: #18342f;
-    text-decoration: wavy;
-    margin: 5px;
-    transition: all 0.3s ease;
-    backdrop-filter: blur(5px);
-    font-size: medium;
+    align-self: center;
+    margin: 0.25rem 0 0;
+    padding: 0.8rem 1.5rem;
+    border: 0;
+    
+    border-radius: 15px;
+    background: linear-gradient(135deg, #059669, #10b981);
+    color: #ffffff;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 7px 18px rgba(30, 125, 153, 0.25);
+    /* transition: transform 220ms ease, background 220ms ease; */
 }
 
-#projectGrid {
-    display: flex;
-    justify-content: space-evenly;
+
+
+/* Card Container Setup */
+.card-container {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  padding: 40px;
+  background-color: #f4f7f6;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* From Uiverse.io by adamgiebl */ 
-.projectCard {
-  width: 190px;
-  height: 254px;
-  border-radius: 20px;
-  padding: 5px;
-  box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
-  background-image: linear-gradient(144deg,#AF40FF, #5B42F3 50%,#00DDEB);
+/* Base Card Styles */
+.custom-card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  max-width: 350px;
+  width: 100%;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
+
+/* Top Image Layout */
+.card-image-wrapper {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+/* Card Content Details */
+.card-details {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-tag {
+  align-self: flex-start;
+  background-color: #e3f2fd;
+  color: #0d47a1;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.card-title {
+  margin: 0 0 10px 0;
+  font-size: 1.35rem;
+  color: #2c3e50;
+  line-height: 1.4;
+}
+
+.card-description {
+  margin: 0 0 20px 0;
+  font-size: 0.95rem;
+  color: #7f8c8d;
+  line-height: 1.6;
+}
+
+/* Bottom Action Button */
+.card-btn {
+  display: block;
+  text-align: center;
+  background-color: #3498db;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 12px 20px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+/* Interactive Hover States */
+.custom-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+.custom-card:hover .card-img {
+  transform: scale(1.05);
+}
+
+.card-btn:hover {
+  background-color: #2980b9;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
@@ -525,4 +773,19 @@ button[type="submit"] {
     color: #18342f;
     border: 2px solid #c7f36b;
     border-radius: 5rem;
+}
+
+
+.error-message {
+    display: none;
+    color: #c0392b;
+    font-size: 14px;
+}
+
+.error-message.show {
+    display: block;
+}
+
+.success-message {
+    color: #1e8449;
 }
