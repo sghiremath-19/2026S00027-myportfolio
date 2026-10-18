@@ -7,10 +7,11 @@
     
     <title>Contact | My Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <script src="theme.js" defer></script>
     <script src="contact.js" defer></script>
 </head>
 
-<body>
+<body class="contact-page">
     <header class="navbar">
         <a href="index.html" class="logo">Sandesh G Hiremath</a>
         <nav>
@@ -22,80 +23,67 @@
                 <a href="contact.html">Contact</a>
             </div>
         </nav>
+        <button class="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
     </header>
     <br>
     <br>
     <main>
-        <br>
-        <br>
+        <div class="contact-layout">
+            <section class="contact-form-panel" aria-labelledby="contact-title">
+                <h1 id="contact-title">Contact</h1>
+                <p class="contact-intro">Have a project or opportunity in mind? Send me a message.</p>
 
-       
-        <section id="card1">
-             <h2 id="done">Contact</h2>
+                <form id="contact-form" novalidate>
+                    <fieldset class="contact-fields">
+                        <legend>Your details</legend>
+                        <div class="form-field">
+                            <label for="name">Your name</label>
+                            <input type="text" id="name" name="name" placeholder="e.g. Jordan Lee" required>
+                            <span class="error-message" id="name-error">Please enter your name.</span>
+                        </div>
+                        <div class="form-field">
+                            <label for="email">Your email</label>
+                            <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                            <span class="error-message" id="email-error">Please enter a valid email.</span>
+                        </div>
+                        <div class="form-field">
+                            <label for="phone_No">Mobile number</label>
+                            <input type="tel" id="phone_No" name="Phone_No" placeholder="Optional">
+                        </div>
+                        <div class="form-field">
+                            <label for="Date">Preferred date</label>
+                            <input type="date" id="Date" name="Date">
+                        </div>
+                    </fieldset>
 
-            <form id="contact-form" novalidate>
-                <fieldset>
-                    <legend><strong>Your details</strong></legend>
-                    <label for="name"><strong>Your Name</strong></label>
-                    <input type="text" id="name" name="name" placeholder="enter your name. Ex:Jhony" >
-                    <span class="error-message" id="name-error">Please enter a message</span>
-                    <br>
-                    <label for="email"><strong>Your Email</strong></label>
-                    <input type="email" id="email" name="email" placeholder=" email. Ex:yyyyy@gmail.com" >
-                    <span class="error-message" id="email-error">Please enter your email</span>
-                </fieldset>
-                <fieldset>
-                    <legend><strong>your message</strong></legend>
-                    <label for="reason"><strong>Why to reach out?</strong></label>
-                    <select id="reason" name="reason" required>
-                        <option value="job">Job opportunity</option>
-                        <option value="intern">Internship</option>
-                        <option value="ent'nt">Entertainment</option>
-                    </select>
-                    <label for="write"><strong>message</strong></label>
-                    <textarea id="write" name="write" placeholder="type here your feedback" rows="2"
-                        cols="20"></textarea>
-                    <span class="error-message" id="message-error">Please enter a message</span>
-                    <button type="submit">Send</button>
-<!-- 
-                </fieldset>
-                <br>
-                <label for="pwd"><strong>Your password</strong></label>
-                <input type="password" id="pwd" name="pwd" placeholder="enter your password." >
-                
-                <br>
-                <label for="phone_No"><strong>Your Mobile No</strong></label>
-                <input type="tel" id="phone_No" name="Phone_No" placeholder="enter your telephone No" >
-                <br>
-                <label for="Date"><strong>Enter date</strong></label>
-                <input type="date" id="Date" name="Date" placeholder="enter todays date" >
-                <br>
-                <label for="Nom"><strong>Number</strong></label>
-                <input type="number" id="Nom" name="Nom" placeholder="enter the Number" >
-                <br>
-                <label for="check"><strong>tick the checkbox</strong></label>
-                <input type="checkbox" id="check" name="check" >
-                <br>
-                <small>choose out of the following:</small>
+                    <fieldset class="contact-fields">
+                        <legend>Your message</legend>
+                        <div class="form-field">
+                            <label for="reason">Reason for reaching out</label>
+                            <select id="reason" name="reason" required>
+                                <option value="job">Job opportunity</option>
+                                <option value="intern">Internship</option>
+                                <option value="entertainment">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-field form-field-wide">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Write your message here" rows="5" required></textarea>
+                            <span class="error-message" id="message-error">Please enter a message.</span>
+                        </div>
+                        <button type="submit">Send message</button>
+                    </fieldset>
+                </form>
+            </section>
 
-                <label for="choose"><strong>yes</strong></label>
-                <input type="radio" id="choose" name="choose" value="yes" >
-                <label for="choose"><strong>no</strong></label>
-                <input type="radio" id="choose" name="choose" value="no" >
-                <label for="choose"><strong>yehaaa</strong></label>
-                <input type="radio" id="choose" name="choose" value="yehha" >
-                <label for="choose"><strong>nhaa</strong></label>
-                <input type="radio" id="choose" name="choose" value="nhaa" >
-                <br>
-
-                <br> -->
-
-            </form>
-        </section>
-        <section id="short">
-            <p> contact Sandesh<br>Email:- sandesh.hiremath@thesiu.in<br>Mobile No:- 81977 92xxx</p>
-        </section>
-        <br>
+            <aside class="contact-details">
+                <span class="contact-eyebrow">Get in touch</span>
+                <h2>Let’s make something useful.</h2>
+                <p>Contact Sandesh for questions, collaborations, or opportunities.</p>
+                <a href="mailto:sandesh.hiremath@thesiu.in">sandesh.hiremath@thesiu.in</a>
+                <p class="contact-phone">Mobile: 81977 92xxx</p>
+            </aside>
+        </div>
 
     </main>
     <br>

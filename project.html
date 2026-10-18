@@ -7,6 +7,7 @@
 
     <title>Projects | My Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <script src="theme.js" defer></script>
     <script src="project.js" defer></script>
 </head>
 
@@ -22,6 +23,7 @@
                 <a href="contact.html">Contact</a>
             </div>
         </nav>
+        <button class="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
     </header>
     <br>
     <main>
@@ -123,11 +125,9 @@
                 </div>
             </div> -->
         </section>
-        <section id="card3">
-            <table>
-                <h2>skills i am learning currently.</h2>
-                <br>
-                <br>
+        <section id="table">
+            <h2 id="skills-heading">Skills I am learning currently</h2>
+            <table aria-labelledby="skills-heading">
                 <thead>
                     <tr>
                         <th scope="col">Skill</th>
@@ -136,32 +136,32 @@
                 </thead>
                 <tbody>
                     <tr>
-                        <td scope="row">HTML</td>
-                        <td scope="row">beginner</td>
+                        <th scope="row">HTML</th>
+                        <td>beginner</td>
                     </tr>
                     <tr>
-                        <td scope="row">CSS</td>
-                        <td scope="row">not yet</td>
+                        <th scope="row">CSS</th>
+                        <td>not yet</td>
                     </tr>
                     <tr>
-                        <td scope="row">JAVA</td>
-                        <td scope="row">not yet</td>
+                        <th scope="row">JAVA</th>
+                        <td>not yet</td>
                     </tr>
                     <tr>
-                        <td scope="row">BOOTSTRAP</td>
-                        <td scope="row">not yet</td>
+                        <th scope="row">BOOTSTRAP</th>
+                        <td>not yet</td>
                     </tr>
                     <tr>
-                        <td scope="row">python</td>
-                        <td scope="row">Confident</td>
+                        <th scope="row">python</th>
+                        <td>Confident</td>
                     </tr>
                     <tr>
-                        <td scope="row">C</td>
-                        <td scope="row">beginner</td>
+                        <th scope="row">C</th>
+                        <td>beginner</td>
                     </tr>
                     <tr>
-                        <td scope="row">SQL</td>
-                        <td scope="row">confident</td>
+                        <th scope="row">SQL</th>
+                        <td>confident</td>
                     </tr>
                 </tbody>
             </table>
