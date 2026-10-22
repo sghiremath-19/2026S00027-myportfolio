@@ -209,7 +209,7 @@ h2 {
     box-sizing: border-box;
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: start;
     align-items: center;
     gap: 1.25rem;
     padding: 2rem;
@@ -221,6 +221,12 @@ h2 {
     backdrop-filter: blur(14px);
     transition: transform 220ms ease, box-shadow 220ms ease;
     
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .card:hover {
